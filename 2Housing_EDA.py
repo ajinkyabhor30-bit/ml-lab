@@ -2,7 +2,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-DATA = r"D:\Ajinkya\Applications\Downloads\TY MLDL Dataset\TY MLDL Dataset"
+DATA = r""
 df = pd.read_csv(f"{DATA}/House Price_dataset.csv")
 df = df.drop(columns=[c for c in df.columns if c.startswith("Unnamed")], errors="ignore")
 num = df.select_dtypes(include="number").columns.tolist()
